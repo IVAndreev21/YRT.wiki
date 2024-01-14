@@ -1,4 +1,4 @@
-# Welcome to YRT Project Wiki
+# Welcome to YRT  Wiki
 
 ![Project Logo](https://github.com/IVAndreev21/YRT/blob/main/resources/logo.png)
 
