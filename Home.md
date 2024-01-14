@@ -7,13 +7,9 @@
 - [About](#About)
   *  Our Team
   *  Summary of our application
-- [Technical overview](#Technical overview)
-- [How to download](#How to download)
+- [Technical overview](https://github.com/IVAndreev21/YRT/wiki/Technical-overview#technical-overview)
+- [How to download](https://github.com/IVAndreev21/YRT/wiki/How-to-download)
 - [Conclusion](#Conclusion)
-
-
-## Introduction
-Welcome to the official documentation for My Project! This wiki provides detailed information about the project, its features, and how to get started.
 
 
 1. Clone the repository:
