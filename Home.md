@@ -11,7 +11,3 @@
 - [How to download](https://github.com/IVAndreev21/YRT/wiki/How-to-download)
 - [Conclusion](#Conclusion)
 
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/your-repository.git
