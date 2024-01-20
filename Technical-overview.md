@@ -28,6 +28,11 @@ Here you can learn a bit more about our backend development and code!
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Microsoft_Office_PowerPoint_%282019%E2%80%93present%29.svg/1200px-Microsoft_Office_PowerPoint_%282019%E2%80%93present%29.svg.png" alt="powerpoint Logo" width="80">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg/1101px-Microsoft_Office_Excel_%282019%E2%80%93present%29.svg.png" alt="excel Logo" width="80">
 <img src="https://www.uml.edu/Images/Microsoft_Teams-Logo.wine_tcm18-331258.png?w=s" alt="Microsoft teams Logo" width="150">
+
+### PARTNERS
+
+<img src="https://cdn.discordapp.com/attachments/957006270869667882/1198412641081770064/BankLogo.png?ex=65becfbf&is=65ac5abf&hm=523dc2c0297f89acede5fecd609a3b60d815b226639ea3e0c84969a7f7b4836b&" alt="Partners logo" width="150">
+
 <h3>Collaborators:</h3>
 <p><a href="https://github.com/IVAndreev21" target="_blank">Ivan Andreev - Scrum Trainer</a></p>
 <p><a href="https://github.com/BKKyovtorov21" target="_blank">Boyan Kyovtorov - Back-end Developer</a></p>
